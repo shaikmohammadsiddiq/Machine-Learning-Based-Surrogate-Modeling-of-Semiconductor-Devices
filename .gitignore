@@ -32,3 +32,7 @@ enhanced_outputs/
 
 # Empty local placeholder notebook
 rfgs.ipynb
+
+# Local report/presentation drafts
+*.docx
+*.pptx
